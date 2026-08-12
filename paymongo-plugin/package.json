@@ -1,8 +1,8 @@
 {
-  "name": "paymongo-plugin",
+  "name": "@lovehandkrafted/paymongo-plugin",
   "version": "0.0.1",
-  "description": "A starter for Medusa plugins.",
-  "author": "Medusa (https://medusajs.com)",
+  "description": "A plugin to integrate PayMongo with Medusa applications",
+  "author": "Ryan Dioneda (https://dioeos.com)",
   "license": "MIT",
   "files": [
     ".medusa/server"
@@ -25,7 +25,8 @@
     "plugin",
     "medusa-plugin-other",
     "medusa-plugin",
-    "medusa-v2"
+    "medusa-v2",
+    "paymongo"
   ],
   "scripts": {
     "build": "medusa plugin:build",
